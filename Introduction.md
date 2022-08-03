@@ -1,4 +1,4 @@
-This SUPLauncher was built by Best of all. They were a previous one before this was started by Nick, and then I hopped on to help him and planned a few features to add. It does not receive any updates now, and I believe they is a lot of room for improvement.
+This SUPLauncher was built by Best of all. They were a [previous one](https://github.com/Nicks-Alt/SUPLauncher) before this was started by Nick, and then I hopped on to help him and planned a few features to add. It does not receive any updates now, and I believe they is a lot of room for improvement.
 
 So instead of updating the old one i created a new one. This one offers more features, and hopefully a lot more efficient.
 
