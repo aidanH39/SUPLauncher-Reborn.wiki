@@ -24,3 +24,5 @@ The data stored is the following:
 
 **User infomation** - Your steamid, api key and all the dupes you have access to!
 
+### Where is it stored
+It is stored on an MYSQL database, locally run by me. The domain goes through Cloudflare, so it has a security layer. HTTPS will be coming soon to futher improve security.
