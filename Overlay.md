@@ -4,7 +4,7 @@ The overlay is a neat feature that can be enabled, in the settings menu, by defa
 
 # Overlay windows
 ![](https://i.imgur.com/7mtQv5l.jpeg)
-Any windows created within the overlay, such as profiles, or dupe manager can be moved anywhere on the screen, and will stay on top of the gmod proccess, to move the window while you are in garrys mod, open the overlay again **OR** you can just press f3 if your in a SUP server, as that will unlock your cursor.
+Any windows created within the overlay, such as profiles, or dupe manager can be moved anywhere by default these windows hide with the overlay, but you can use the pin feature to keep them ontop even when the overlay is hidden, just click on the pin in the top right. To move the window while you are in garrys mod, open the overlay again **OR** you can just press f3 if your in a SUP server, as that will unlock your cursor.
 
 # Profile Overlays (STAFF TOOL)
 ![](https://i.imgur.com/paS3nRO.png)
