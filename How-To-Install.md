@@ -17,6 +17,8 @@ V3.0.0 is kinda easier to install than previous versions, but at the same time n
 ![](https://i.imgur.com/KYe9LZD.gif)
 
 
+Now go ahead and run the .appinstaller file
+
 
 ## How to update
 
