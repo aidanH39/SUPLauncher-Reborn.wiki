@@ -1,9 +1,9 @@
 # The Overlay
-![](https://i.imgur.com/MOmtV3m.jpeg)
+![](https://i.imgur.com/7aYPQuy.png)
 The overlay is a neat feature that can be enabled, in the settings menu, by default it is enabled. The default keybind is ALT + S. This can also be changed in the settings menu!
 
 # Overlay windows
-![](https://i.imgur.com/7mtQv5l.jpeg)
+![](https://i.imgur.com/7mvqKmy.jpeg)
 Any windows created within the overlay, such as profiles, or dupe manager can be moved anywhere by default these windows hide with the overlay, but you can use the pin feature to keep them ontop even when the overlay is hidden, just click on the pin in the top right. To move the window while you are in garrys mod, open the overlay again **OR** you can just press f3 if your in a SUP server, as that will unlock your cursor.
 
 # Profile Overlays (STAFF TOOL)
